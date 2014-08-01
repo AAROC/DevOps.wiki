@@ -1,4 +1,4 @@
-This is the CVMFS Ops Campaign for August 2014 - 
+This is the CVMFS Ops Campaign for August 2014 - #AAROCCVMFS2014
 
 # Motivation
 
