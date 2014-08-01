@@ -1,4 +1,4 @@
 [Campaigns](wiki/Ops-Campaigns)
 * [Accounting](wiki/AccountingCampaign-2014-08)
-* Argus
+* [Argus](wiki/ArgusCampaign2014)
 * [CMVFS](wiki/CVMFS-Campaign-2014)
