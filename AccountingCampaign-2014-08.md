@@ -1,4 +1,4 @@
-# August 2014 Accounting Campaign
+# August 2014 Accounting Campaign - #AAROCAPEL2014
 
 ## Motivation 
 Accounting is a big deal - for many obvious reasons. While many sites have local accounting, a global, comprehensive accounting system is necessary for interoperability (and is a requirement of the EGI.eu interoperability). 
