@@ -19,3 +19,4 @@ The regional server has been installed and configured. After a very long and con
 
 The procedure to follow is described by EGI at [https://wiki.egi.eu/wiki/MAN09_Accounting_data_publishing](https://wiki.egi.eu/wiki/MAN09_Accounting_data_publishing)
 
+Test
