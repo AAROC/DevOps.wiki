@@ -13,8 +13,38 @@ The accounting system we are using is the APEL accounting system, which consists
 
 ## Description of work to be done
  * ***ROC*** : Deployment and integration of the regional accounting server.
- * ***Sites*** : The APEL client needs to be installed on the CE (or a local machine which can interact with the CE.
+ * ***Sites*** : The APEL client needs to be installed on the CE (or a local machine which can interact with the CE).
 
 The regional server has been installed and configured. After a very long and confusing period, we are successfully publishing data from at least 2 SAGrid sites (ZA-UJ, ZA-WITS-CORE) and one MAGRID site (MA-01-CNRST). There is a major difference between the APEL client for EMI/UMD2 and EMI/UMD3. 
 
 The procedure to follow is described by EGI at [https://wiki.egi.eu/wiki/MAN09_Accounting_data_publishing](https://wiki.egi.eu/wiki/MAN09_Accounting_data_publishing)
+
+the simplest way is to install the apel client in the CE ,  Please find bellow a quick how-to :
+
+ * ***Install & configure apel client*** 
+
+    * yum install apel-ssm apel-lib apel-client
+    * Install the apel client database 
+    * edit the /etc/apel/client.cfg (you should specify the database settings and the site name)
+    * edit the /etc/apel/sender.cfg (here are the setting used for aaroc :
+        use_ssl: false
+        destination:  /queue/global.accounting.cpu.ZA-MERAKA
+    * Set up a cron job to run the APEL parsers once per day.
+
+ * ***Install & configure apel parser*** 
+
+     * yum install apel-parsers
+     * edit the /etc/apel/parser.cfg  (you should specify the apel client database settings , the site name and the lrms and the  blah  log directory)
+     * Set up a cron job to run the APEL parsers once per day.
+
+Once the site configured    , you can run the parser and the client manually and check the log files
+ * ***Install & configure apel parser*** 
+    /usr/bin/apelclient   -> /var/log/apel/client.log
+    /usr/bin/apelparser  -> /var/log/apelparser.log
+
+ * ***Add  glite-apel endpoint in the GOC-DB *** 
+Add the configured  glite-apel endpoint to your site in the GOC-DB.
+
+for more information ,  please check the  apel client administration guides :
+    https://twiki.cern.ch/twiki/pub/EMI/EMI3APELClient/APEL_Publisher_System_Administrator_Guide.pdf
+    https://twiki.cern.ch/twiki/pub/EMI/EMI3APELClient/APEL_Parsers_System_Administrator_Guide.pdf
