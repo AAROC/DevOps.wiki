@@ -38,13 +38,15 @@ the simplest way is to install the apel client in the CE ,  Please find bellow a
      * Set up a cron job to run the APEL parsers once per day.
 
 Once the site configured    , you can run the parser and the client manually and check the log files
- * ***Install & configure apel parser*** 
+
     /usr/bin/apelclient   -> /var/log/apel/client.log
     /usr/bin/apelparser  -> /var/log/apelparser.log
 
- * ***Add  glite-apel endpoint in the GOC-DB *** 
+ * ***Add glite-apel endpoint in GOC-DB*** 
 Add the configured  glite-apel endpoint to your site in the GOC-DB.
-
-for more information ,  please check the  apel client administration guides :
+ * ***References*** 
+For more information ,  please check the  apel client administration guides :
     https://twiki.cern.ch/twiki/pub/EMI/EMI3APELClient/APEL_Publisher_System_Administrator_Guide.pdf
+
     https://twiki.cern.ch/twiki/pub/EMI/EMI3APELClient/APEL_Parsers_System_Administrator_Guide.pdf
+
