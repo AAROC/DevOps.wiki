@@ -56,7 +56,7 @@ Add the configured  glite-apel endpoint to your site in the GOC-DB.
 
 For more information ,  please check the apel client administration guides:
 
-* https://twiki.cern.ch/twiki/pub/EMI/EMI3APELClient/APEL_Publisher_System_Administrator_Guide.pdf
+[APEL_Publisher_System_Administrator_Guide](* https://twiki.cern.ch/twiki/pub/EMI/EMI3APELClient/APEL_Publisher_System_Administrator_Guide.pdf)
 
-* https://twiki.cern.ch/twiki/pub/EMI/EMI3APELClient/APEL_Parsers_System_Administrator_Guide.pdf
+[APEL_Parsers_System_Administrator_Guide](https://twiki.cern.ch/twiki/pub/EMI/EMI3APELClient/APEL_Parsers_System_Administrator_Guide.pdf)
 
