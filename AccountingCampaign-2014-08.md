@@ -24,11 +24,14 @@ the simplest way is to install the apel client in the CE ,  Please find bellow a
  * ***Install & configure apel client*** 
 
     * yum install apel-ssm apel-lib apel-client
-    * Install the apel client database 
+    * Install the apel client database (The schema is located at /usr/share/apel/client.sql)
     * edit the /etc/apel/client.cfg (you should specify the database settings and the site name)
     * edit the /etc/apel/sender.cfg (here are the setting used for AAROC :
+
         use_ssl: false
+
         destination:  /queue/global.accounting.cpu.ZA-MERAKA
+
     * Set up a cron job to run the APEL parsers once per day.
 
  * ***Install & configure apel parser*** 
@@ -40,13 +43,16 @@ the simplest way is to install the apel client in the CE ,  Please find bellow a
 Once the site configured    , you can run the parser and the client manually and check the log files
 
     /usr/bin/apelclient   -> /var/log/apel/client.log
+
     /usr/bin/apelparser  -> /var/log/apelparser.log
+
 
  * ***Add glite-apel endpoint in GOC-DB*** 
 
 Add the configured  glite-apel endpoint to your site in the GOC-DB.
 
- * ***References*** 
+
+
 
 For more information ,  please check the apel client administration guides:
 
