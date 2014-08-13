@@ -52,9 +52,9 @@ Once the site configured    , you can run the parser and the client manually and
 Add the configured  glite-apel endpoint to your site in the GOC-DB.
 
 
+ * ***References*** 
 
-
-For more information ,  please check the apel client administration guides:
+For more information ,  please check the Apel client administration guides:
 
 [APEL_Publisher_System_Administrator_Guide](* https://twiki.cern.ch/twiki/pub/EMI/EMI3APELClient/APEL_Publisher_System_Administrator_Guide.pdf)
 
