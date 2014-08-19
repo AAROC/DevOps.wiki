@@ -27,19 +27,38 @@ the simplest way is to install the apel client in the CE ,  Please find bellow a
     * Install the apel client database (The schema is located at /usr/share/apel/client.sql)
     * edit the /etc/apel/client.cfg (you should specify the database settings and the site name)
     * edit the /etc/apel/sender.cfg (here are the setting used for AAROC :
+          
+             bdii: ldap://lcg-bdii.cern.ch:2170
 
-        use_ssl: false
+             network: PROD
 
-        destination:  /queue/global.accounting.cpu.ZA-MERAKA
+             use_ssl: false
+
+             destination:  /queue/global.accounting.cpu.ZA-MERAKA
 
     * Set up a cron job to run the APEL parsers once per day.
 
  * ***Install & configure apel parser*** 
 
      * yum install apel-parsers
-     * edit the /etc/apel/parser.cfg  (you should specify the apel client database settings , the site name and the lrms and the  blah  log directory)
-     * Set up a cron job to run the APEL parsers once per day.
+     * Apply the following fix if the version is 1.2.1-1 :  
+              replace lines (180 to 185 ) in /usr/bin/apelparser with the following :
+     ```python
+                        try:
+                            try:
+                                fp = gzip.open(abs_file)
+                                parsed, total = parse_file(parser, apel_db,
+                                                           fp, reparse)
+                            except IOError, e:  # not a gzipped file
+                                fp = open(abs_file, 'r')
+                                parsed, total = parse_file(parser, apel_db,
+                                                           fp, reparse)
+      ```
 
+     * edit the /etc/apel/parser.cfg  (you should specify the apel client database settings , the site name and the lrms and the  blah  log directories)
+     * set up a cron job to run the APEL parsers once per day.
+
+ * *** Testing*** 
 Once the site configured    , you can run the parser and the client manually and check the log files
 
     /usr/bin/apelclient   -> /var/log/apel/client.log
@@ -59,4 +78,8 @@ For more information ,  please check the Apel client administration guides:
 [APEL_Publisher_System_Administrator_Guide](* https://twiki.cern.ch/twiki/pub/EMI/EMI3APELClient/APEL_Publisher_System_Administrator_Guide.pdf)
 
 [APEL_Parsers_System_Administrator_Guide](https://twiki.cern.ch/twiki/pub/EMI/EMI3APELClient/APEL_Parsers_System_Administrator_Guide.pdf)
+
+ * ***Server-side***
+ 
+The admin of the apel server will add the DN of the new apel client to list of accepted dns (/etc/apel/dns ) .
 
