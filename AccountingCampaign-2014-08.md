@@ -58,7 +58,8 @@ the simplest way is to install the apel client in the CE ,  Please find bellow a
      * edit the /etc/apel/parser.cfg  (you should specify the apel client database settings , the site name and the lrms and the  blah  log directories)
      * set up a cron job to run the APEL parsers once per day.
 
- * *** Testing*** 
+ * ***Testing*** 
+
 Once the site configured    , you can run the parser and the client manually and check the log files
 
     /usr/bin/apelclient   -> /var/log/apel/client.log
