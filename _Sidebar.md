@@ -2,3 +2,4 @@
 * [Accounting](wiki/AccountingCampaign-2014-08)
 * [Argus](wiki/ArgusCampaign2014)
 * [CMVFS](wiki/CVMFS-Campaign-2014)
+[Site Hardware](wiki/Site+Hardware)
