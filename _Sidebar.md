@@ -4,3 +4,4 @@ Quick Links
    * [Argus](wiki/ArgusCampaign2014)
    * [CMVFS](wiki/CVMFS-Campaign-2014)
  * [Site Hardware](wiki/Site+Hardware)
+ * [Playbooks](wiki/Ansible+Playbook+Notes)
