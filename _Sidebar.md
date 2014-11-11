@@ -6,3 +6,5 @@ Quick Links
    * [CMVFS](wiki/CVMFS-Campaign-2014)
  * [Site Hardware](wiki/Site+Hardware)
  * [Playbooks](wiki/Ansible+Playbook+Notes)
+ * Situation Reports
+   * [Identity Situation Reports](wiki/IdSitRep)
