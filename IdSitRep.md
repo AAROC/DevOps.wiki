@@ -5,6 +5,7 @@ This is the situation report of the development of Identity Services in the Afri
 | Site | CA | LDAP | IdP | Science Gateway | Uses Zimbra ? | Milestone (due/done ?) |
 |:----:|:--:|:----:|:---:|:---------------:|:-------------:|:----------------------:|
 | SAGrid | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :negative_squared_cross_mark: | no | |
+| ZAMREN | :question: | :white_check_mark: | :white_check_mark: | :negative_squared_cross_mark: | :white_check_mark: | |
 | MAREN  | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :question: | |
 | DIT    | :question: | :white_check_mark: | :white_check_mark: | :negative_squared_cross_mark: | :question: |
 | KENET  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: | :question: | |
