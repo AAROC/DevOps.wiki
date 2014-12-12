@@ -16,7 +16,7 @@ The main impact is that A/R for sites is degraded, which is not the sites' probl
 
 ## Description of work to be done
  * ***ROC*** : Definition of services to be replicated and DevOps code for deployment
- * ***MA-CNRST-01*** : Provision VMs with relevant IP and config on which to deploy the services.
+ * ***MA-01-CNRST*** : Provision VMs with relevant IP and config on which to deploy the services.
 
 We would like the machines to be available in both "regions" of the ROC - north and south. For this reason, we plan to put the failover services in Morocco. Futher backup instances can be considered later. 
 
