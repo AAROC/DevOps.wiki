@@ -31,3 +31,10 @@ ok: [sgw.ternet.or.tz] => {
 ```
 At this point, you can go to the liferay instance - `https://your.sgw.host.name` - where you are presented with something like this : 
 ![](images/Screenshot from 2015-01-20 12:20:19.png)
+
+By clicking on the "Finish Configuration" button, you customise the Liferay application for first use, and are presented with
+![](images/LiferayAfterFirstConfig.png)
+Click on "Go to portal", and you will be taken to a screen where you can change the default password of the first test user : 
+![](images/ChangeTestPassword.png)
+As you can see by the context panel above, the user is authenticated. Once you change the password, you are presented with the (empty) home screen:
+![](images/FirstLogin.png)
