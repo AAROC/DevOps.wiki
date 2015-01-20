@@ -1,4 +1,4 @@
-# Deploying a Science Gateway 
+# Deploying a Science Gateway
 
 There is a role to deploy a [Catania Science Gateway](http://sourceforge.net/projects/ctsciencegtwys/) based on [Liferay](http://www.liferay.com). The default scenario foresees that authentication to the gateway will be done with Shibboleth tokens from an identity provider registered in a federation - this means that such an IDP should be already configured and we provide a [playbook](wiki/idp-ldap-playbook) for that too.
 
@@ -12,7 +12,7 @@ Once you have run the `liferay-csgf.yml` playbook, you need to perform an initia
   1. Log in the first time with this user, and accept the EULA
   1. Restart the Liferay domain
   1. Go to Liferay control panel, the "portal settings area"
-  1. Configure LDAP authentication: 
+  1. Configure LDAP authentication:
     1. Add ldap server
     1. Add principle cn
     1. Configure user search path and attributes
@@ -22,19 +22,53 @@ We now provide more detail on each step
 
 ## Create first test user.
 
-When the playbook finishes, you are presented with this message : 
+When the playbook finishes, you are presented with this message :
 ```
-TASK: [Inform the user to complete liferay setup] ***************************** 
+TASK: [Inform the user to complete liferay setup] *****************************
 ok: [sgw.ternet.or.tz] => {
     "msg": "after the playbook completes, you have to access the liferay web page and confirm the configuration. Then you have to manually restart the liferay domain in order to complete the installation"
 }
 ```
-At this point, you can go to the liferay instance - `https://your.sgw.host.name` - where you are presented with something like this : 
+At this point, you can go to the liferay instance - `https://your.sgw.host.name` - where you are presented with something like this :
 ![](images/Screenshot from 2015-01-20 12:20:19.png)
 
 By clicking on the "Finish Configuration" button, you customise the Liferay application for first use, and are presented with
 ![](images/LiferayAfterFirstConfig.png)
-Click on "Go to portal", and you will be taken to a screen where you can change the default password of the first test user : 
+Click on "Go to portal", and you will be taken to a screen where you can change the default password of the first test user :
 ![](images/ChangeTestPassword.png)
 As you can see by the context panel above, the user is authenticated. Once you change the password, you are presented with the (empty) home screen:
 ![](images/FirstLogin.png)
+
+Now, restart the Liferay domain as ***liferayadmin*** user:
+
+```
+cd /opt/glassfish/glassfish3/bin
+[liferayadmin@sgw bin]$ ./asadmin stop-domain liferay
+Waiting for the domain to stop ......
+Command stop-domain executed successfully.
+[liferayadmin@sgw bin]$ ./asadmin start-domain liferay
+Waiting for liferay to start ..........................................................................
+Successfully started the domain : liferay
+domain  Location: /opt/glassfish/glassfish3/glassfish/domains/liferay
+Log File: /opt/glassfish/glassfish3/glassfish/domains/liferay/logs/server.log
+Admin Port: 4848
+Command start-domain executed successfully.
+```
+Once you've logged in again as the test user, you have to accept the Terms of Use :
+![](images/TermsOfUse.png)
+and select a reminder question for password reset
+
+You are now ready to configure Authentication.
+
+## Configure LDAP server
+
+You are now ready to configure authentication via LDAP/Shibboleth. Go to the Portal Settings in the Liferay "Portal" section:
+![](images/PortalSetting.png)
+You are provided with several authentication options
+
+  1. Click on LDAP tab
+  2. Enable LDAP
+  3. Add the LDAP server
+  4. Add the Base DN `dc=local`
+  5. Add the "principle" - the user that liferay will connect to the LDAP server and apply import as - usually `cn=liferayadmin,dc=local`, along with their password
+  6. Test the LDAP connection
