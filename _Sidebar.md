@@ -7,5 +7,7 @@ Quick Links
    * [CMVFS](wiki/CVMFS-Campaign-2014)
  * [Site Hardware](wiki/Site+Hardware)
  * [Playbooks](wiki/Ansible+Playbook+Notes)
+    * [LDAP-backed Shibboleth Identity Provider](wiki/idp-ldap-playbook)
+    * [Liferay/SAGA based Science Gateway](wiki/liferay-csgf-playbook)
  * Situation Reports
    * [Identity Situation Reports](wiki/IdSitRep)
