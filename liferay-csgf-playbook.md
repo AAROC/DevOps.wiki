@@ -30,3 +30,4 @@ ok: [sgw.ternet.or.tz] => {
 }
 ```
 At this point, you can go to the liferay instance - `https://your.sgw.host.name` - where you are presented with something like this : 
+![](images/Screenshot from 2015-01-20 12:20:19.png)
