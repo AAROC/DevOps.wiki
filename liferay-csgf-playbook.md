@@ -18,3 +18,15 @@ Once you have run the `liferay-csgf.yml` playbook, you need to perform an initia
     1. Configure user search path and attributes
     1. Check authentication
 
+We now provide more detail on each step
+
+## Create first test user.
+
+When the playbook finishes, you are presented with this message : 
+```
+TASK: [Inform the user to complete liferay setup] ***************************** 
+ok: [sgw.ternet.or.tz] => {
+    "msg": "after the playbook completes, you have to access the liferay web page and confirm the configuration. Then you have to manually restart the liferay domain in order to complete the installation"
+}
+```
+At this point, you can go to the liferay instance - `https://your.sgw.host.name` - where you are presented with something like this : 
