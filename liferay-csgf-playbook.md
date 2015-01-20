@@ -64,6 +64,7 @@ You are now ready to configure Authentication.
 
 You are now ready to configure authentication via LDAP/Shibboleth. Go to the Portal Settings in the Liferay "Portal" section:
 ![](images/PortalSetting.png)
+
 You are provided with several authentication options
 
   1. Click on LDAP tab
@@ -71,4 +72,6 @@ You are provided with several authentication options
   3. Add the LDAP server
   4. Add the Base DN `dc=local`
   5. Add the "principle" - the user that liferay will connect to the LDAP server and apply import as - usually `cn=liferayadmin,dc=local`, along with their password
-  6. Test the LDAP connection
+  6. Test the LDAP connection - this will import the existing users
+
+## Enable Shibboleth authentication
