@@ -8,4 +8,13 @@ While most of the configuration of the liferay application and glassfish server 
 
 Once you have run the `liferay-csgf.yml` playbook, you need to perform an initial login to the Liferay application running at `http://<science-gatway-host>`. Then, follow these steps
 
-  1. Create the first test user : 
+  1. Create the first test user
+  1. Log in the first time with this user, and accept the EULA
+  1. Restart the Liferay domain
+  1. Go to Liferay control panel, the "portal settings area"
+  1. Configure LDAP authentication: 
+    1. Add ldap server
+    1. Add principle cn
+    1. Configure user search path and attributes
+    1. Check authentication
+
