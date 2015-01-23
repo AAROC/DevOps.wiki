@@ -8,7 +8,8 @@ Meeting details
 
 # Agenda
 
-2. 1. General Situation
+1. General Situation
+1. User community feedback (SKA, H3A, ?)
 1. Status of Core services
   1. Grid services
   2. Identity services
