@@ -138,7 +138,9 @@ The playbook itself is very simple, acting on two hosts in the inventory, applyi
 The playbook uses a generic user `ansible` to connect to the machines, executing tasks on the remote side with sudo. This user is created and configured by the `bootstrap` play referred to above. 
 
 # Congrats ! (best check though)
-Well done, you have a working Shibboleth IdP and LDAP installation ! Now, there are some things you can check to satisfy your skepticism that things are actually working fine. These are described in #98
+Well done, you have a working Shibboleth IdP and LDAP installation ! Now, there are some things you can check to satisfy your skepticism that things are actually working fine. These are described in #98.
+
+
 
 
  
