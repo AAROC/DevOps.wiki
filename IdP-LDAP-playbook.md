@@ -1,5 +1,6 @@
 # Playbook for deploying and configuring LDAP and Identity Provider
 <!-- TOC depth:6 withLinks:1 updateOnSave:1 -->
+
 - [Playbook for deploying and configuring LDAP and Identity Provider](#playbook-for-deploying-and-configuring-ldap-and-identity-provider)
 	- [Fitness for purpose](#fitness-for-purpose)
 	- [Prerequisites](#prerequisites)
@@ -13,6 +14,7 @@
 	- [Execute the playbooks.](#execute-the-playbooks)
 - [Congrats ! (best check though)](#congrats-best-check-though)
 - [Workarounds](#workarounds)
+
 <!-- /TOC -->
 
 **TL;DR** `ansible-playbook -i <inventory> idp-ldap.yml`
@@ -153,8 +155,18 @@ The playbook itself is very simple, acting on two hosts in the inventory, applyi
 The playbook uses a generic user `ansible` to connect to the machines, executing tasks on the remote side with sudo. This user is created and configured by the `bootstrap` play referred to above.
 
 # Congrats ! (best check though)
-Well done, you have a working Shibboleth IdP and LDAP installation ! Now, there are some things you can check to satisfy your skepticism that things are actually working fine. These are described in #98.
+Well done, you have a working Shibboleth IdP and LDAP installation ! Now, there are some things you can check to satisfy your skepticism that things are actually working fine. The ticket for reporting or suggesting further testsis #98.
+
+## LDAP functional tests
+
+These are some functional tests  that should be run before putting the service into production[^WIP]
+  1. Can you access the LDAP server locally ?
+  	1. 	Check: run ldapsearch on the `dc=local` branche
 
 # Workarounds
 
 Look, this is pretty awesome stuff, but nobody's perfect ! Given the limited manpower and time we can dedicate to this project, there are going to be some moments when you just need to make a minor tweak. If you end up running this playbook and - heaven forbid ! - you don't end up with a perfectly-configured shiny new identity service, :astonished: then here are the [workarounds](ldap-idp-workarounds) that we have found to work.
+
+--------
+
+[^WIP]: As of 02/2015 this is still a work in progress and we expressly state that these have to be done manually. Yes, robots will take over this in the future.
