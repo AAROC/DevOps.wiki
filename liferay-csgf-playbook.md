@@ -77,3 +77,7 @@ You are provided with several authentication options
   6. Test the LDAP connection - this will import the existing users
 
 ## Enable Shibboleth authentication
+
+## Tell the e-token 
+
+you need an etoken server to connect to the science gateway. The IP of your science gateway needs to be approved from the etoken server.
