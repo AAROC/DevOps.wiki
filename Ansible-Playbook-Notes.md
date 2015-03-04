@@ -5,3 +5,4 @@ We have prepared several roles for Ansible playbooks to configure various servic
 Each role should be self-documenting in the "meta" section, however most also have some context which is not explicitly written. Various notes and assumptions will be included therefore in this wiki.
 
   * [IdP-LDAP playbook](idp-ldap-playbook)
+  * [User Interface](ui-playbook)
