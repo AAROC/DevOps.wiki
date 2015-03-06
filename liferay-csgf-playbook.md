@@ -1,6 +1,13 @@
-
-
 # Deploying a Science Gateway
+
+<!-- TOC depth:6 withLinks:1 updateOnSave:1 -->
+- [Deploying a Science Gateway](#deploying-a-science-gateway)
+- [Step-by-step manual configuration of Liferay](#step-by-step-manual-configuration-of-liferay)
+	- [Create first test user.](#create-first-test-user)
+	- [Configure LDAP server](#configure-ldap-server)
+	- [Enable Shibboleth authentication](#enable-shibboleth-authentication)
+	- [Tell the e-token](#tell-the-e-token)
+<!-- /TOC -->
 
 There is a role to deploy a [Catania Science Gateway](http://sourceforge.net/projects/ctsciencegtwys/) based on [Liferay](http://www.liferay.com). The default scenario foresees that authentication to the gateway will be done with Shibboleth tokens from an identity provider registered in a federation - this means that such an IDP should be already configured and we provide a [playbook](wiki/idp-ldap-playbook) for that too.
 
@@ -75,9 +82,12 @@ You are provided with several authentication options
   4. Add the Base DN `dc=local`
   5. Add the "principle" - the user that liferay will connect to the LDAP server and apply import as - usually `cn=liferayadmin,dc=local`, along with their password
   6. Test the LDAP connection - this will import the existing users
+  7.
+
+
 
 ## Enable Shibboleth authentication
 
-## Tell the e-token 
+## Tell the e-token
 
 you need an etoken server to connect to the science gateway. The IP of your science gateway needs to be approved from the etoken server.
