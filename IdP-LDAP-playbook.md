@@ -51,7 +51,7 @@ Below, we will describe in detail the steps.
 First, you would do well to do some background reading :
 
   * [How Ansible works](http://www.ansible.com/how-ansible-works)
-  * [Overview of the IDP/LDAP roles](http://aaroc.github.io/devops/DevOps-v0-0-3-Release/)
+  * [Overview of the IDP/LDAP roles](http://aaroc.github.io/devops/2014/10/24/DevOps-v0-0-3-Release/)
 
 ## Get Ansible onto your control host.
 
