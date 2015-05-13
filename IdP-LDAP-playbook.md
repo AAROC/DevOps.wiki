@@ -169,7 +169,8 @@ Look, this is pretty awesome stuff, but nobody's perfect ! Given the limited man
 
 # Common Issues and Troubleshooting
 
-During the course of a few installations, we have come across a few common issues that seemt to be happening. You can find them [here](ldap-idp-troubleshooting)
+During the course of a few installations, we have come across a few common issues that seem to be happening. You can find them [here](ldap-idp-troubleshooting)
+
 --------
 
 [^WIP]: As of 02/2015 this is still a work in progress and we expressly state that these have to be done manually. Yes, robots will take over this in the future.
